@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SewaKita - Katalog Penyewaan Barang di Sintang</title>
+<meta name="description" content="SewaKita: katalog sewa sound system, tenda, kamera, perlengkapan camping, dan elektronik di Sintang, Kalimantan Barat.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<header><div class="wrap nav"><a href="#beranda" class="logo"><i>S</i>SewaKita</a>
+<button id="burger" aria-label="Buka menu">☰</button>
+<nav class="menu" id="menu"><a href="#beranda" data-p="beranda">Beranda</a><a href="#katalog" data-p="katalog">Katalog</a><a href="#cara-sewa" data-p="cara-sewa">Cara Sewa</a><a href="#tentang" data-p="tentang">Tentang Kami</a></nav></div></header>
+<main>
+<div id="v-beranda">
+<div class="hero"><div class="wrap"><h1>Sewa barang dan peralatan di Sintang, tanpa ribet.</h1><p>Sound system, tenda, kamera, perlengkapan camping, dan elektronik dari penyedia lokal. Pilih barang, lalu pesan langsung lewat WhatsApp.</p>
+<form class="search" id="hs"><input id="hq" placeholder="Cari barang, mis. tenda atau kamera" aria-label="Cari barang"><button class="btn">Cari</button></form></div></div>
+<section class="s"><div class="wrap"><h2>Kategori penyewaan</h2><p class="sub">Pilih kategori untuk melihat barang yang tersedia.</p><div class="cats" id="cats"></div></div></section>
+<section class="s" style="background:var(--bg)"><div class="wrap"><h2>Barang populer</h2><p class="sub">Beberapa pilihan yang siap disewa.</p><div class="grid" id="home-grid"></div><p style="margin-top:22px"><a class="btn" href="#katalog">Lihat semua barang</a></p></div></section>
+</div>
+<div id="v-katalog" hidden><section class="s"><div class="wrap"><h2>Katalog barang</h2><p class="sub" id="count"></p>
+<div class="tools"><input id="q" placeholder="Cari nama atau deskripsi barang" aria-label="Cari"><select id="cat" aria-label="Kategori"></select><select id="av" aria-label="Ketersediaan"><option value="">Semua status</option><option value="1">Tersedia</option><option value="0">Sedang disewa</option></select></div>
+<div class="grid" id="grid"></div></div></section></div>
+<div id="v-detail" hidden><section class="s"><div class="wrap" id="detail"></div></section></div>
+<div id="v-cara-sewa" hidden><section class="s"><div class="wrap"><h2>Cara sewa</h2><p class="sub">Empat langkah mudah untuk menyewa barang.</p>
+<div class="steps"><div class="step"><b>1</b><h3>Pilih barang</h3><p>Cari di katalog dan cek status ketersediaannya.</p></div><div class="step"><b>2</b><h3>Buka detail</h3><p>Lihat harga per hari, lokasi, dan informasi penyedia.</p></div><div class="step"><b>3</b><h3>Pesan via WhatsApp</h3><p>Tekan tombol pesan. Pesan otomatis sudah berisi nama barang.</p></div><div class="step"><b>4</b><h3>Sepakati dan ambil</h3><p>Atur durasi, pembayaran, dan pengambilan langsung dengan penyedia.</p></div></div>
+<p class="note">Syarat umum: membawa KTP, menjaga barang dengan baik, dan mengembalikan tepat waktu. Detail lain mengikuti kesepakatan dengan penyedia.</p></div></section></div>
+<div id="v-tentang" hidden><section class="s"><div class="wrap" style="max-width:760px"><h2>Tentang kami</h2><p class="sub">Katalog sewa untuk warga Sintang.</p>
+<p>SewaKita mempertemukan penyewa dengan penyedia barang dan peralatan di Sintang, Kalimantan Barat. Kami membantu warga menemukan perlengkapan acara, dokumentasi, wisata alam, dan elektronik dengan cepat dan transparan.</p>
+<div class="box"><b>Catatan:</b> Seluruh data barang, harga, dan penyedia di website ini adalah data simulasi untuk keperluan tugas kuliah.</div>
+<p>Kontak: <b>halo@sewakita.example</b> · Sintang, Kalimantan Barat</p></div></section></div>
+</main>
+<footer><div class="wrap"><b>SewaKita</b><p>Katalog penyewaan barang dan peralatan di Sintang, Kalimantan Barat.</p><p>&copy; 2026 SewaKita. Data simulasi untuk tugas kuliah. <a href="admin.html"><u>Masuk admin</u></a></p></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="js/config.js"></script><script src="js/demo-data.js"></script><script src="js/db.js"></script><script src="js/app.js"></script></body></html>

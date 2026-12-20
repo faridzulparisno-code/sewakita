@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin - SewaKita</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head><body>
+<header><div class="wrap nav"><a href="index.html" class="logo"><i>S</i>SewaKita Admin</a><div class="menu" style="display:flex"><a href="index.html">Lihat situs</a><a href="#" id="out" hidden>Keluar</a></div></div></header>
+<main class="wrap" style="padding-top:20px;padding-bottom:40px">
+<div id="warn" class="msg" hidden>Supabase belum diatur. Isi <b>js/config.js</b> dan jalankan <b>supabase/schema.sql</b> (lihat README).</div>
+<form class="login" id="lf"><h2 style="color:var(--navy)">Login admin</h2><label>Email<input type="email" id="em" required autocomplete="username"></label><label>Kata sandi<input type="password" id="pw" required autocomplete="current-password"></label><button class="btn">Masuk</button><p class="msg" id="lm" hidden></p></form>
+<div id="dash" hidden><div style="display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:14px;flex-wrap:wrap"><h2 style="color:var(--navy)">Kelola barang</h2><button class="btn" id="add">+ Tambah barang</button></div>
+<div class="tbl"><table><thead><tr><th>Foto</th><th>Nama</th><th>Kategori</th><th>Harga/hari</th><th>Status</th><th>Aksi</th></tr></thead><tbody id="tb"></tbody></table></div></div></main>
+<dialog id="dlg"><form class="f" id="ff"><h2 id="dt" style="color:var(--navy)">Barang</h2>
+<label>Nama barang<input id="f_name" required></label>
+<div class="two"><label>Kategori<select id="f_category"><option>Sound System</option><option>Tenda dan Kursi</option><option>Kamera</option><option>Perlengkapan Camping</option><option>Peralatan Elektronik</option></select></label><label>Harga sewa per hari (Rp)<input id="f_price" type="number" min="0" required></label></div>
+<label>Deskripsi<textarea id="f_description" rows="3"></textarea></label>
+<div class="two"><label>Lokasi<input id="f_location"></label><label>Status<select id="f_available"><option value="1">Tersedia</option><option value="0">Sedang disewa</option></select></label></div>
+<div class="two"><label>Nama penyedia<input id="f_provider_name"></label><label>WhatsApp penyedia (62...)<input id="f_provider_wa" inputmode="numeric" placeholder="6281234567890"></label></div>
+<label>Foto barang (unggah)<input type="file" id="f_file" accept="image/*"></label><img id="pv" alt="" style="max-height:110px;border-radius:8px" hidden>
+<p class="msg" id="fm" hidden></p><div style="display:flex;gap:8px;justify-content:flex-end"><button type="button" class="btn sec" id="cx">Batal</button><button class="btn" id="sv">Simpan</button></div></form></dialog>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="js/config.js"></script><script src="js/demo-data.js"></script><script src="js/db.js"></script><script src="js/admin.js"></script></body></html>
